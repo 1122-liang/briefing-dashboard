@@ -1,18 +1,30 @@
 window.__SNAPSHOT__ = {
-  "updated_at": "2026-11-27T15:57:22",
+  "updated_at": "2026-11-30T11:23:07",
   "count": 7,
   "stocks": [
     {
-      "symbol": "SZ300085",
-      "name": "银之杰",
+      "symbol": "SH688630",
+      "name": "芯碁微装",
       "marketplace": "CN",
-      "watched": "2026-11-27T13:01:43"
+      "watched": "2026-11-30T10:02:41"
     },
     {
-      "symbol": "SZ300561",
-      "name": "汇金科技",
+      "symbol": "SH688820",
+      "name": "盛合晶微",
       "marketplace": "CN",
-      "watched": "2026-11-27T13:01:22"
+      "watched": "2026-11-30T09:39:39"
+    },
+    {
+      "symbol": "SH688629",
+      "name": "华丰科技",
+      "marketplace": "CN",
+      "watched": "2026-11-30T09:39:28"
+    },
+    {
+      "symbol": "SZ301316",
+      "name": "慧博云通",
+      "marketplace": "CN",
+      "watched": "2026-11-30T09:32:07"
     },
     {
       "symbol": "SZ000158",
@@ -21,22 +33,10 @@ window.__SNAPSHOT__ = {
       "watched": "2026-11-27T10:50:59"
     },
     {
-      "symbol": "SZ300324",
-      "name": "旋极信息",
-      "marketplace": "CN",
-      "watched": "2026-11-27T10:44:21"
-    },
-    {
       "symbol": "SZ301391",
       "name": "卡莱特",
       "marketplace": "CN",
       "watched": "2026-11-27T10:44:14"
-    },
-    {
-      "symbol": "SZ300339",
-      "name": "润和软件",
-      "marketplace": "CN",
-      "watched": "2026-11-27T09:47:47"
     },
     {
       "symbol": "SH600410",
@@ -47,6 +47,63 @@ window.__SNAPSHOT__ = {
   ]
 };
 window.__CHANGELOG__ = [
+  {
+    "date": "2026-11-30",
+    "changes": [
+      {
+        "time": "10:27",
+        "action": "add",
+        "symbol": "SH688630",
+        "name": "芯碁微装",
+        "watched": "2026-11-30T10:02:41"
+      },
+      {
+        "time": "10:27",
+        "action": "remove",
+        "symbol": "SZ300324",
+        "name": "旋极信息"
+      },
+      {
+        "time": "09:43",
+        "action": "add",
+        "symbol": "SH688629",
+        "name": "华丰科技",
+        "watched": "2026-11-30T09:39:28"
+      },
+      {
+        "time": "09:43",
+        "action": "add",
+        "symbol": "SH688820",
+        "name": "盛合晶微",
+        "watched": "2026-11-30T09:39:39"
+      },
+      {
+        "time": "09:38",
+        "action": "remove",
+        "symbol": "SZ300339",
+        "name": "润和软件"
+      },
+      {
+        "time": "09:33",
+        "action": "add",
+        "symbol": "SZ301316",
+        "name": "慧博云通",
+        "watched": "2026-11-30T09:32:07"
+      },
+      {
+        "time": "09:33",
+        "action": "remove",
+        "symbol": "SZ300085",
+        "name": "银之杰"
+      },
+      {
+        "time": "09:23",
+        "action": "remove",
+        "symbol": "SZ300561",
+        "name": "汇金科技"
+      }
+    ]
+  },
   {
     "date": "2026-11-27",
     "changes": [

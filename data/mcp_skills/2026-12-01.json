@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T09:25:45.689597+08:00",
+ "skills_summary": {
+  "total_count": 82,
+  "self_created": 20,
+  "builtin": 61,
+  "external": 1,
+  "external_with_source": 1,
+  "no_source": 0,
+  "updates_needed": 1,
+  "note": "Python 环境再度迁移：当前工作环境为 venv ~/.workbuddy/binaries/python/envs/default（基于 3.13.12）；PATH 上的基础解释器 3.13.12 未装任何三方包；Framework Python 3.11 仍保留旧包集（legacy，未清退）"
+ },
+ "external_skills": [
+  {
+   "name": "a-stock-data",
+   "source": "https://github.com/simonlin1212/a-stock-data",
+   "current_version": "3.1",
+   "latest_version": "3.10.5",
+   "status": "needs_update",
+   "note": "本地 1991 行 / 71KB，上游 7821 行 / 443KB；跨越 3.10 系列大版本（端点从七层增至十五层·87 端点）。本地 description 已按 skill-description-normalization 规则压缩（约 240 字符 vs 上游 550+），升级后必须重做描述规范化，否则触发语被宿主截断"
+  },
+  {
+   "name": "其余 61 个内置 skill（a-share-pro、ima-mcp 等）",
+   "source": "bundled/plugin",
+   "current_version": "跟随宿主版本",
+   "latest_version": "跟随宿主版本",
+   "status": "skip",
+   "note": "WorkBuddy 内置，脚本标记「可在 WorkBuddy 内直接更新」，不纳入手工比对；20 个自建 skill 按规则跳过"
+  }
+ ],
+ "mcp_services": [
+  {
+   "name": "lexiang",
+   "type": "Remote MCP (streamable-http)",
+   "current_version": "N/A (remote)",
+   "latest_version": "N/A (remote)",
+   "status": "up_to_date",
+   "note": "远程服务，无本地版本；mcp.json 中 disabled:true"
+  },
+  {
+   "name": "dayu-financials",
+   "type": "Local MCP (stdio)",
+   "current_version": "custom",
+   "latest_version": "custom",
+   "status": "up_to_date",
+   "note": "自定义本地服务；解释器仍指向 Framework Python 3.11；disabled:true"
+  },
+  {
+   "name": "claude-memory",
+   "type": "npm MCP (stdio)",
+   "current_version": "2.0.1",
+   "latest_version": "2.0.1",
+   "status": "up_to_date",
+   "note": "版本一致；但 mcp.json 的 node 路径为 22.23.4-6，而 claude-memory-fts 只装在 22.12.0 → 配置路径缺陷复现（上次为 22.22.2-6）；disabled:true"
+  },
+  {
+   "name": "scrapling",
+   "type": "pip MCP (stdio, 独立 venv)",
+   "current_version": "0.5.1",
+   "latest_version": "0.5.2",
+   "status": "needs_update",
+   "note": "真实版本取 mcp-servers/scrapling-venv 实测 0.5.1（脚本读到 0.4.15 是 Framework 3.11 旧包，非服务实际版本）→ 仅差 1 个补丁版；disabled:true"
+  },
+  {
+   "name": "lighthouse-ops",
+   "type": "Remote MCP",
+   "current_version": "N/A (remote)",
+   "latest_version": "N/A (remote)",
+   "status": "up_to_date",
+   "note": "远程服务；disabled:true"
+  }
+ ],
+ "python_packages": [
+  {
+   "name": "akshare",
+   "current_version": "1.18.94",
+   "latest_version": "1.20.70",
+   "status": "needs_update",
+   "note": "落后 2 个次版本（跨 1.19 一整条线），升级后需回归 RPS/偏离度取数"
+  },
+  {
+   "name": "tushare",
+   "current_version": "1.4.29",
+   "latest_version": "1.4.29",
+   "status": "up_to_date",
+   "note": "-"
+  },
+  {
+   "name": "pandas",
+   "current_version": "3.0.5",
+   "latest_version": "3.1.2",
+   "status": "needs_update",
+   "note": "次版本升级，涉及 DataFrame 行为，需回归 K 线/偏离度/周度复盘脚本"
+  },
+  {
+   "name": "numpy",
+   "current_version": "2.5.2",
+   "latest_version": "2.5.5",
+   "status": "needs_update",
+   "note": "3.13 环境已可升（此前 3.11 上限问题已随环境迁移消解）"
+  },
+  {
+   "name": "requests",
+   "current_version": "2.34.2",
+   "latest_version": "2.34.2",
+   "status": "up_to_date",
+   "note": "-"
+  },
+  {
+   "name": "pyarrow",
+   "current_version": "24.0.0",
+   "latest_version": "26.0.1",
+   "status": "needs_update",
+   "note": "跨 2 个大版本，parquet 缓存格式兼容性需验证（.kline_pivot_cache.parquet / rps_history）"
+  },
+  {
+   "name": "lxml",
+   "current_version": "6.0.2",
+   "latest_version": "6.2.1",
+   "status": "needs_update",
+   "note": "-"
+  },
+  {
+   "name": "beautifulsoup4",
+   "current_version": "4.14.3",
+   "latest_version": "4.15.0",
+   "status": "needs_update",
+   "note": "-"
+  },
+  {
+   "name": "matplotlib",
+   "current_version": "3.10.8",
+   "latest_version": "3.11.2",
+   "status": "needs_update",
+   "note": "-"
+  }
+ ],
+ "api_checks": [
+  {
+   "name": "aihot 站点根域",
+   "endpoint": "https://aihot.virxact.com",
+   "status": "ok",
+   "http_code": 200,
+   "bytes": 230778,
+   "note": "裸 curl（无 UA/无压缩）返回 403；带 UA + --compressed 返回 200。自动化提示词中的探活命令缺这两项，会产生假阴性"
+  },
+  {
+   "name": "aihot 站点主域",
+   "endpoint": "https://aihot.news",
+   "status": "ok",
+   "http_code": 200,
+   "bytes": 230778,
+   "note": "同上"
+  },
+  {
+   "name": "aihot API v1",
+   "endpoint": "https://aihot.news/api/v1/items?mode=selected&window=24h&limit=3&by=published",
+   "status": "ok",
+   "http_code": 200,
+   "bytes": 3317,
+   "note": "新增硬约束：必须 Accept-Encoding: gzip/br，否则 406 compression-required。Skill 内已用 curl --compressed，兼容；纯 urllib 调用会失败"
+  }
+ ],
+ "updates_available": 9,
+ "updates_details": {
+  "mcp": [
+   {
+    "name": "scrapling",
+    "from": "0.5.1",
+    "to": "0.5.2",
+    "action": "/Users/liang/.workbuddy/mcp-servers/scrapling-venv/bin/pip install -U scrapling"
+   }
+  ],
+  "python_packages": [
+   {
+    "name": "akshare",
+    "from": "1.18.94",
+    "to": "1.20.70",
+    "action": "envs/default/bin/pip install -U akshare"
+   },
+   {
+    "name": "pandas",
+    "from": "3.0.5",
+    "to": "3.1.2",
+    "action": "envs/default/bin/pip install -U pandas"
+   },
+   {
+    "name": "numpy",
+    "from": "2.5.2",
+    "to": "2.5.5",
+    "action": "envs/default/bin/pip install -U numpy"
+   },
+   {
+    "name": "pyarrow",
+    "from": "24.0.0",
+    "to": "26.0.1",
+    "action": "envs/default/bin/pip install -U pyarrow"
+   },
+   {
+    "name": "lxml",
+    "from": "6.0.2",
+    "to": "6.2.1",
+    "action": "envs/default/bin/pip install -U lxml"
+   },
+   {
+    "name": "beautifulsoup4",
+    "from": "4.14.3",
+    "to": "4.15.0",
+    "action": "envs/default/bin/pip install -U beautifulsoup4"
+   },
+   {
+    "name": "matplotlib",
+    "from": "3.10.8",
+    "to": "3.11.2",
+    "action": "envs/default/bin/pip install -U matplotlib"
+   }
+  ],
+  "skills": [
+   {
+    "name": "a-stock-data",
+    "from": "3.1",
+    "to": "3.10.5",
+    "action": "同步上游正文后重做 description 规范化（前 149 字符内落完整触发语）"
+   }
+  ],
+  "blocked": [
+   {
+    "name": "claude-memory",
+    "from": "2.0.1",
+    "to": "2.0.1",
+    "reason": "版本无更新，但 node 路径指向 22.23.4-6（未装该包），需改回 22.12.0 方能注册工具"
+   }
+  ]
+ },
+ "skills": [
+  {
+   "name": "a-stock-data（外部安装）",
+   "current_version": "3.1",
+   "latest_version": "3.10.5",
+   "status": "needs_update"
+  },
+  {
+   "name": "自建 skill（agent_created，跳过）",
+   "current_version": "20 个",
+   "latest_version": "-",
+   "status": "skip"
+  },
+  {
+   "name": "WorkBuddy 内置 skill（跳过）",
+   "current_version": "61 个",
+   "latest_version": "跟随宿主",
+   "status": "skip"
+  }
+ ]
+}

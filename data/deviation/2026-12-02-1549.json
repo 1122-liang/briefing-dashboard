@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:49:04.757576+08:00",
+  "runs": [
+    {
+      "time": "15:49",
+      "generated_at": "2026-12-02T15:49:04.757576+08:00",
+      "method": {
+        "adjust": "qfq",
+        "lookback_months": 60,
+        "source": "tencent_qfq",
+        "threshold_rule": "Top5偏离的中间3值均值",
+        "threshold_dn_rule": "Bottom5偏离的中间3值均值",
+        "low_watch_gap_pp": 12,
+        "low_slope_min_pp": -5
+      },
+      "stocks": [
+        {
+          "name": "紫金矿业",
+          "code": "601899",
+          "price": 24.26,
+          "deviation_pct": -13.5,
+          "threshold_pct": 37.7,
+          "trigger_price": 38.63,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -21.5,
+          "low_trigger_price": 22.0,
+          "slope_pct": -6.7,
+          "low_gap_pp": 8.1,
+          "low_status": "watch_reject",
+          "low_layers": {
+            "depth": true,
+            "slope": false,
+            "valuation": "na"
+          }
+        },
+        {
+          "name": "紫金黄金国际",
+          "code": "02259",
+          "price": 112.8,
+          "deviation_pct": -12.4,
+          "threshold_pct": 35.6,
+          "trigger_price": 174.66,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -30.0,
+          "low_trigger_price": 90.22,
+          "slope_pct": 2.2,
+          "low_gap_pp": 17.5,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "宝丰能源",
+          "code": "600989",
+          "price": 20.74,
+          "deviation_pct": -6.1,
+          "threshold_pct": 27.8,
+          "trigger_price": 28.22,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -20.3,
+          "low_trigger_price": 17.61,
+          "slope_pct": -2.4,
+          "low_gap_pp": 14.2,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "中国石油",
+          "code": "601857",
+          "price": 12.65,
+          "deviation_pct": 3.2,
+          "threshold_pct": 36.8,
+          "trigger_price": 16.77,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -18.8,
+          "low_trigger_price": 9.95,
+          "slope_pct": 17.9,
+          "low_gap_pp": 22.0,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "巨化股份",
+          "code": "600160",
+          "price": 25.56,
+          "deviation_pct": -16.7,
+          "threshold_pct": 37.9,
+          "trigger_price": 42.31,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -29.9,
+          "low_trigger_price": 21.51,
+          "slope_pct": -22.5,
+          "low_gap_pp": 13.2,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "川恒股份",
+          "code": "002895",
+          "price": 31.0,
+          "deviation_pct": 0.8,
+          "threshold_pct": 43.3,
+          "trigger_price": 44.08,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -32.0,
+          "low_trigger_price": 20.92,
+          "slope_pct": -4.2,
+          "low_gap_pp": 32.8,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "三美股份",
+          "code": "603379",
+          "price": 44.08,
+          "deviation_pct": -8.9,
+          "threshold_pct": 40.8,
+          "trigger_price": 68.13,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -28.4,
+          "low_trigger_price": 34.66,
+          "slope_pct": -18.9,
+          "low_gap_pp": 19.5,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "云天化",
+          "code": "600096",
+          "price": 25.28,
+          "deviation_pct": -6.1,
+          "threshold_pct": 40.4,
+          "trigger_price": 37.77,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -28.0,
+          "low_trigger_price": 19.37,
+          "slope_pct": -9.9,
+          "low_gap_pp": 22.0,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "药明康德",
+          "code": "603259",
+          "price": 149.8,
+          "deviation_pct": -2.3,
+          "threshold_pct": 36.7,
+          "trigger_price": 209.61,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -31.4,
+          "low_trigger_price": 105.18,
+          "slope_pct": 13.7,
+          "low_gap_pp": 29.1,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "赣锋锂业",
+          "code": "002460",
+          "price": 34.6,
+          "deviation_pct": -14.2,
+          "threshold_pct": 43.7,
+          "trigger_price": 57.95,
+          "status": "normal",
+          "valuation": {
+            "pessimistic": 14.3,
+            "neutral": 17.88,
+            "optimistic": 21.45
+          },
+          "threshold_dn_pct": -30.6,
+          "low_trigger_price": 27.96,
+          "slope_pct": -28.9,
+          "low_gap_pp": 16.5,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "天华新能",
+          "code": "300390",
+          "price": 35.12,
+          "deviation_pct": -19.1,
+          "threshold_pct": 70.5,
+          "trigger_price": 74.02,
+          "status": "normal",
+          "valuation": null,
+          "threshold_dn_pct": -36.9,
+          "low_trigger_price": 27.39,
+          "slope_pct": -37.1,
+          "low_gap_pp": 17.8,
+          "low_status": "normal",
+          "low_layers": null
+        },
+        {
+          "name": "中矿资源",
+          "code": "002738",
+          "price": 33.19,
+          "deviation_pct": -15.5,
+          "threshold_pct": 48.7,
+          "trigger_price": 58.37,
+          "status": "normal",
+          "valuation": {
+            "pessimistic": 1.55,
+            "neutral": 1.94,
+            "optimistic": 2.33
+          },
+          "threshold_dn_pct": -30.9,
+          "low_trigger_price": 27.13,
+          "slope_pct": -25.8,
+          "low_gap_pp": 15.4,
+          "low_status": "normal",
+          "low_layers": null
+        }
+      ],
+      "gold_rr": {
+        "spot": 3608.96,
+        "spot_change_pct": -1.03,
+        "data_time": "2026-12-02 07:00 UTC",
+        "terms": [
+          {
+            "period": "1W",
+            "rr": -4.8,
+            "daily_change": -0.59,
+            "signal": "强烈偏空🔻"
+          },
+          {
+            "period": "1M",
+            "rr": -4.15,
+            "daily_change": -0.31,
+            "signal": "强烈偏空🔻"
+          },
+          {
+            "period": "3M",
+            "rr": -2.93,
+            "daily_change": -0.14,
+            "signal": "强烈偏空🔻"
+          },
+          {
+            "period": "6M",
+            "rr": -1.69,
+            "daily_change": -0.07,
+            "signal": "强烈偏空🔻"
+          },
+          {
+            "period": "9M",
+            "rr": -0.8,
+            "daily_change": -0.0,
+            "signal": "偏空📉"
+          },
+          {
+            "period": "1Y",
+            "rr": -0.18,
+            "daily_change": 0.01,
+            "signal": "中性偏空"
+          }
+        ]
+      }
+    }
+  ],
+  "_filename": "2026-12-02-1549.json",
+  "_saved_at": "2026-12-02T15:49:04.757834+08:00"
+}

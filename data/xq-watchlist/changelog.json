@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-02",
+    "changes": [
+      {
+        "time": "09:17",
+        "action": "remove",
+        "symbol": "SH688630",
+        "name": "芯碁微装"
+      },
+      {
+        "time": "09:17",
+        "action": "remove",
+        "symbol": "SZ301316",
+        "name": "慧博云通"
+      },
+      {
+        "time": "09:17",
+        "action": "remove",
+        "symbol": "SZ301391",
+        "name": "卡莱特"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "changes": [
       {

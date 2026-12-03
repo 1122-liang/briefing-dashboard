@@ -1,34 +1,78 @@
 window.__SNAPSHOT__ = {
-  "updated_at": "2026-12-02T09:32:49",
-  "count": 4,
+  "updated_at": "2026-12-03T15:29:46",
+  "count": 3,
   "stocks": [
     {
-      "symbol": "SH688820",
-      "name": "盛合晶微",
+      "symbol": "SZ002642",
+      "name": "荣联科技",
       "marketplace": "CN",
-      "watched": "2026-11-30T09:39:39"
+      "watched": "2026-12-03T09:35:15"
     },
     {
-      "symbol": "SH688629",
-      "name": "华丰科技",
+      "symbol": "SZ301313",
+      "name": "凡拓数创",
       "marketplace": "CN",
-      "watched": "2026-11-30T09:39:28"
+      "watched": "2026-12-02T09:57:56"
     },
     {
       "symbol": "SZ000158",
       "name": "常山北明",
       "marketplace": "CN",
       "watched": "2026-11-27T10:50:59"
-    },
-    {
-      "symbol": "SH600410",
-      "name": "华胜天成",
-      "marketplace": "CN",
-      "watched": "2026-11-27T09:37:36"
     }
   ]
 };
 window.__CHANGELOG__ = [
+  {
+    "date": "2026-12-03",
+    "changes": [
+      {
+        "time": "10:36",
+        "action": "remove",
+        "symbol": "SH600410",
+        "name": "华胜天成"
+      },
+      {
+        "time": "10:36",
+        "action": "remove",
+        "symbol": "SH688629",
+        "name": "华丰科技"
+      },
+      {
+        "time": "10:36",
+        "action": "remove",
+        "symbol": "SH688801",
+        "name": "燧原科技-U"
+      },
+      {
+        "time": "10:36",
+        "action": "remove",
+        "symbol": "SH688820",
+        "name": "盛合晶微"
+      },
+      {
+        "time": "09:37",
+        "action": "add",
+        "symbol": "SZ002642",
+        "name": "荣联科技",
+        "watched": "2026-12-03T09:35:15"
+      },
+      {
+        "time": "09:23",
+        "action": "add",
+        "symbol": "SH688801",
+        "name": "燧原科技-U",
+        "watched": "2026-12-02T13:03:26"
+      },
+      {
+        "time": "09:23",
+        "action": "add",
+        "symbol": "SZ301313",
+        "name": "凡拓数创",
+        "watched": "2026-12-02T09:57:56"
+      }
+    ]
+  },
   {
     "date": "2026-12-02",
     "changes": [

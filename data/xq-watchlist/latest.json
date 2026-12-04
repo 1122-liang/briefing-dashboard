@@ -1,24 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:29:46",
-  "count": 3,
-  "stocks": [
-    {
-      "symbol": "SZ002642",
-      "name": "荣联科技",
-      "marketplace": "CN",
-      "watched": "2026-12-03T09:35:15"
-    },
-    {
-      "symbol": "SZ301313",
-      "name": "凡拓数创",
-      "marketplace": "CN",
-      "watched": "2026-12-02T09:57:56"
-    },
-    {
-      "symbol": "SZ000158",
-      "name": "常山北明",
-      "marketplace": "CN",
-      "watched": "2026-11-27T10:50:59"
-    }
-  ]
+  "updated_at": "2026-12-04T15:56:52",
+  "count": 0,
+  "stocks": []
 }

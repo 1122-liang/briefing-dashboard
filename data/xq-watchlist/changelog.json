@@ -1,5 +1,145 @@
 [
   {
+    "date": "2026-12-04",
+    "changes": [
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SH600410",
+        "name": "华胜天成"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SH603009",
+        "name": "北特科技"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ000026",
+        "name": "飞亚达"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ000062",
+        "name": "深圳华强"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ002164",
+        "name": "宁波东力"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ002708",
+        "name": "光洋股份"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ300984",
+        "name": "金沃股份"
+      },
+      {
+        "time": "11:25",
+        "action": "remove",
+        "symbol": "SZ301529",
+        "name": "福赛科技"
+      },
+      {
+        "time": "11:00",
+        "action": "add",
+        "symbol": "SZ000062",
+        "name": "深圳华强",
+        "watched": "2026-12-04T10:57:05"
+      },
+      {
+        "time": "10:35",
+        "action": "remove",
+        "symbol": "SZ002197",
+        "name": "证通电子"
+      },
+      {
+        "time": "10:35",
+        "action": "remove",
+        "symbol": "SZ301313",
+        "name": "凡拓数创"
+      },
+      {
+        "time": "10:05",
+        "action": "add",
+        "symbol": "SZ000026",
+        "name": "飞亚达",
+        "watched": "2026-12-04T10:03:32"
+      },
+      {
+        "time": "10:05",
+        "action": "add",
+        "symbol": "SZ002164",
+        "name": "宁波东力",
+        "watched": "2026-12-04T10:03:38"
+      },
+      {
+        "time": "09:45",
+        "action": "add",
+        "symbol": "SH603009",
+        "name": "北特科技",
+        "watched": "2026-12-04T09:45:17"
+      },
+      {
+        "time": "09:40",
+        "action": "add",
+        "symbol": "SZ300984",
+        "name": "金沃股份",
+        "watched": "2026-12-04T09:37:53"
+      },
+      {
+        "time": "09:40",
+        "action": "remove",
+        "symbol": "SZ000158",
+        "name": "常山北明"
+      },
+      {
+        "time": "09:40",
+        "action": "remove",
+        "symbol": "SZ002642",
+        "name": "荣联科技"
+      },
+      {
+        "time": "09:35",
+        "action": "add",
+        "symbol": "SH600410",
+        "name": "华胜天成",
+        "watched": "2026-12-04T09:31:51"
+      },
+      {
+        "time": "09:35",
+        "action": "add",
+        "symbol": "SZ002708",
+        "name": "光洋股份",
+        "watched": "2026-12-04T09:34:54"
+      },
+      {
+        "time": "09:35",
+        "action": "add",
+        "symbol": "SZ301529",
+        "name": "福赛科技",
+        "watched": "2026-12-04T09:33:21"
+      },
+      {
+        "time": "09:30",
+        "action": "add",
+        "symbol": "SZ002197",
+        "name": "证通电子",
+        "watched": "2026-12-04T09:28:16"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "changes": [
       {
